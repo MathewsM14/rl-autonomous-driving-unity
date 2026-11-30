@@ -1,0 +1,4 @@
+track,model,episodes,success_rate_pct,crash_rate_pct,mean_reward,std_reward,median_reward,mean_ckpts,std_ckpts,median_ckpts,mean_v1_s,std_v1_s,n_v1,mean_v2_s,std_v2_s,n_v2
+pista_8,Q-Learning Tabular,100,8.0,90.0,156.58,121.55,154.13,12.16,8.27,12.0,45.51,3.11,56,40.38,1.59,17
+pista_8,DQN Base,100,0.0,100.0,11.71,5.58,10.9,2.06,0.42,2.0,-1.0,0.0,0,-1.0,0.0,0
+pista_8,DQN-SPOM (Seguro),100,100.0,0.0,374.06,0.3,374.06,26.0,0.0,26.0,38.73,0.32,100,37.61,0.28,100
