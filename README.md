@@ -41,11 +41,14 @@ Este repositorio contiene la implementación experimental, los pesos entrenados 
    pip install -r requirements.txt
 
 2. **Ejecutar demostración visual interactiva (en vivo):**
-    python src/demo_sustentacion.py
+   ```bash
+   python src/demo_sustentacion.py
    
 3. **Reproducir evaluación estadística (N = 100 episodios):**
-    python src/eval_models.py
+   ```bash
+   python src/eval_models.py
    
 4. **Regenerar gráficas científicas en formato IEEE:**
-    python src/plot_training_ieee.py
-    python src/plot_ieee_comparison.py
+   ```bash
+   python src/plot_training_ieee.py
+   python src/plot_ieee_comparison.py
