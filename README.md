@@ -53,5 +53,5 @@ Este repositorio contiene la implementación experimental, los pesos entrenados,
    
 4. **Regenerar gráficas científicas en formato IEEE:**
    ```bash
-   python src/plot_training_ieee.py
-   python src/plot_ieee_comparison.py
+   python src/plot_training.py
+   python src/plot_evaluation.py
