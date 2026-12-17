@@ -103,7 +103,7 @@ def train():
                         next_state = extract_state_r7(decision_steps.obs)
                         crashed = False
 
-                        # Detección de checkpoints 
+                        # Detección de checkpoints (+5.0) y vuelta completa (+20.0)
                         if reward >= 18.0:
                             checkpoints += 1
                             lap_timestamps.append(round(steps * STEP_DURATION_S, 2))

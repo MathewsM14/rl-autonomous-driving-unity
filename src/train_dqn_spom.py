@@ -12,12 +12,12 @@ from mlagents_envs.side_channel.engine_configuration_channel import EngineConfig
 ENV_PATH = "./Build_Car/ProyectoCarroIA.exe"
 NUM_EPISODES = 5000
 CHECKPOINTS_PER_LAP = 12
-MAX_CHECKPOINTS = 26          
-SAFETY_MAX_STEPS = 1500       
-EVAL_WINDOW = 50             
-MIN_EVAL_EPISODE = 200        
+MAX_CHECKPOINTS = 26          # 2 vueltas completas (24) + 2 checkpoints
+SAFETY_MAX_STEPS = 1500       # Seguro anti-bucle (150s simulados)
+EVAL_WINDOW = 50              # Ventana móvil para evaluar y guardar el mejor modelo
+MIN_EVAL_EPISODE = 200        # Episodio mínimo antes de guardar best_dqn_spom_model.pth
 
-# Hiperparámetros base 
+# Hiperparámetros base (idénticos a train_dqn.py para comparación justa)
 BATCH_SIZE = 128
 GAMMA = 0.99
 LR_START = 2.5e-4
@@ -28,13 +28,13 @@ EPS_START = 1.0
 EPS_END = 0.01
 EPS_DECAY = 0.9988
 
-# Hiperparámetros específicos de SPOM_DQN
-ZETA_MARGIN = 0.08           
-BETA_POL = 60.0           
-PER_ALPHA = 0.6            
-PER_BETA_IS_START = 0.4     
-PER_BETA_IS_END = 1.0        
-PER_EPS = 1e-6                
+# Hiperparámetros específicos de SPOM_DQN (Doble cabeza + umbral dinámico + PER)
+ZETA_MARGIN = 0.08            # Margen de tolerancia sobre el riesgo mínimo seguro
+BETA_POL = 60.0               # Factor de polarización para acciones fuera del conjunto seguro
+PER_ALPHA = 0.6               # Exponente de priorización por error TD de riesgo Q_h
+PER_BETA_IS_START = 0.4       # Exponente inicial de Importance Sampling
+PER_BETA_IS_END = 1.0         # Recocido lineal hasta 1.0
+PER_EPS = 1e-6                # Constante para evitar prioridad cero
 
 # Tiempo físico de Unity
 FIXED_DELTA_TIME = 0.02

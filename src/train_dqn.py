@@ -12,10 +12,10 @@ from mlagents_envs.side_channel.engine_configuration_channel import EngineConfig
 ENV_PATH = "./Build_Car/ProyectoCarroIA.exe"
 NUM_EPISODES = 5000
 CHECKPOINTS_PER_LAP = 12
-MAX_CHECKPOINTS = 26          
-SAFETY_MAX_STEPS = 1500       
-EVAL_WINDOW = 50             
-MIN_EVAL_EPISODE = 200        
+MAX_CHECKPOINTS = 26          # 2 vueltas completas (24) + 2 checkpoints
+SAFETY_MAX_STEPS = 1500       # Seguro anti-bucle (150s simulados)
+EVAL_WINDOW = 50              # Ventana móvil para evaluar y guardar el mejor modelo
+MIN_EVAL_EPISODE = 200        # Episodio mínimo antes de guardar best_dqn_model.pth
 
 BATCH_SIZE = 128
 GAMMA = 0.99
@@ -27,7 +27,7 @@ EPS_START = 1.0
 EPS_END = 0.01
 EPS_DECAY = 0.9988
 
-# Tiempo físico de Unity 
+# Tiempo físico de Unity (ajustar DECISION_PERIOD según tu componente Decision Requester)
 FIXED_DELTA_TIME = 0.02
 DECISION_PERIOD = 5
 STEP_DURATION_S = FIXED_DELTA_TIME * DECISION_PERIOD
@@ -159,7 +159,7 @@ def train():
                         next_state = extract_state_r7(decision_steps.obs)
                         crashed = False
 
-                        # Detección de checkpoints
+                        # Detección de checkpoints (+5.0) y vuelta completa (+20.0)
                         if reward >= 18.0:
                             checkpoints += 1
                             lap_timestamps.append(round(steps * STEP_DURATION_S, 2))
