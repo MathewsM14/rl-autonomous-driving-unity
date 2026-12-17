@@ -64,7 +64,7 @@ Este repositorio contiene la implementación experimental, los pesos entrenados,
 ---
 
 ## Entorno y Reproducibilidad
-- **Software:** Unity 6 (`6000.6.0f1`, DX11), `mlagents-envs` v1.1.0, Python 3.10.11, PyTorch 2.14.1, Windows 11 Pro (`26200.10248`).
+- **Software:** Unity 6 (`6000.6.0f1`, DX11), `mlagents-envs` v1.1.0, Python 3.10.11, PyTorch 2.14.1, Windows 11 Pro.
 - **Hardware:** AMD Ryzen 5 4600H (6C/12T), 16 GB RAM DDR4 3200 MHz, AMD Radeon Graphics (Vega), SSD NVMe 512 GB.
 - **Modelos seleccionados (ventana móvil $W=50$):** Q-Learning (ep. 2481), DQN (ep. 3295), DDQN (ep. 4859) y DQN-SPOM (ep. 3990).
 
