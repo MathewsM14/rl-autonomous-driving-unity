@@ -2,4 +2,5 @@ track,model,episodes,success_rate_pct,crash_rate_pct,mean_reward,std_reward,medi
 pista_original,Q-Learning Tabular,100,92.0,8.0,275.59,35.08,285.3,25.28,2.67,26.0,25.31,0.51,99,21.1,0.51,92
 pista_original,DQN Base,100,54.0,46.0,215.84,90.93,287.9,20.38,7.26,26.0,20.45,0.19,78,17.51,0.24,54
 pista_original,Double DQN (DDQN),100,99.0,1.0,289.23,14.24,290.67,25.89,1.1,26.0,23.01,0.34,100,21.74,0.36,99
-pista_original,DQN-SPOM (Seguro),100,99.0,1.0,291.46,8.8,292.33,25.94,0.6,26.0,22.68,0.27,100,21.34,0.3,99
+pista_original,DQN-SPOM (Sin Pol.),100,99.0,1.0,291.46,8.8,292.33,25.94,0.6,26.0,22.68,0.27,100,21.34,0.3,99
+pista_original,DQN-SPOM (Seguro),100,97.0,3.0,289.67,15.12,292.34,25.82,1.03,26.0,22.69,0.28,100,21.29,0.31,97

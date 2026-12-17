@@ -1,0 +1,501 @@
+track,model,episode,init_lateral_offset_m,init_yaw_deg,status,reward,steps,sim_time_s,checkpoints,laps_distance,lap1_time_s,lap2_time_s
+pista_8_mirror,Q-Learning Tabular,1,-0.3764,-9.3714,CHOQUE,48.977,215,21.5,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,2,1.3521,2.7282,COMPLETADO,368.92,824,82.4,26,2.17,40.6,35.0
+pista_8_mirror,Q-Learning Tabular,3,0.696,-3.7129,CHOQUE,219.76,600,60.0,17,1.42,43.0,-1.0
+pista_8_mirror,Q-Learning Tabular,4,0.296,0.1714,COMPLETADO,367.384,866,86.6,26,2.17,43.7,36.2
+pista_8_mirror,Q-Learning Tabular,5,-1.0319,8.1513,CHOQUE,48.059,230,23.0,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,6,-1.032,-5.0142,COMPLETADO,368.419,852,85.2,26,2.17,42.1,36.2
+pista_8_mirror,Q-Learning Tabular,7,-1.3257,-1.7923,CHOQUE,48.015,236,23.6,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,8,1.0985,5.111,CHOQUE,48.384,221,22.1,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,9,0.3033,-5.424,COMPLETADO,368.797,842,84.2,26,2.17,42.4,35.0
+pista_8_mirror,Q-Learning Tabular,10,0.6242,-8.4604,CHOQUE,48.056,221,22.1,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,11,-1.4382,-4.205,CHOQUE,48.36,235,23.5,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,12,1.4097,-6.7756,CHOQUE,47.759,222,22.2,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,13,0.9973,8.594,CHOQUE,48.09,224,22.4,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,14,-0.863,6.1624,COMPLETADO,367.429,877,87.7,26,2.17,44.4,36.4
+pista_8_mirror,Q-Learning Tabular,15,-0.9545,2.6681,CHOQUE,220.924,614,61.4,17,1.42,43.9,-1.0
+pista_8_mirror,Q-Learning Tabular,16,-0.9498,7.4292,CHOQUE,48.597,240,24.0,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,17,-0.5873,6.0734,COMPLETADO,367.976,869,86.9,26,2.17,43.3,36.5
+pista_8_mirror,Q-Learning Tabular,18,0.0743,-6.2686,COMPLETADO,367.978,852,85.2,26,2.17,41.3,37.3
+pista_8_mirror,Q-Learning Tabular,19,-0.2042,7.8512,CHOQUE,12.805,136,13.6,2,0.17,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,20,-0.6263,0.7868,COMPLETADO,367.892,856,85.6,26,2.17,42.8,36.0
+pista_8_mirror,Q-Learning Tabular,21,0.3356,6.1488,COMPLETADO,368.138,834,83.4,26,2.17,40.7,36.0
+pista_8_mirror,Q-Learning Tabular,22,-1.0815,7.9218,CHOQUE,48.005,247,24.7,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,23,-0.6236,-3.6399,CHOQUE,220.797,623,62.3,17,1.42,44.6,-1.0
+pista_8_mirror,Q-Learning Tabular,24,-0.4009,-7.799,CHOQUE,220.178,589,58.9,17,1.42,41.8,-1.0
+pista_8_mirror,Q-Learning Tabular,25,-0.1318,-5.4413,CHOQUE,49.146,221,22.1,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,26,0.8555,-1.4578,CHOQUE,219.241,587,58.7,17,1.42,40.9,-1.0
+pista_8_mirror,Q-Learning Tabular,27,-0.901,6.3603,COMPLETADO,367.406,873,87.3,26,2.17,44.4,36.3
+pista_8_mirror,Q-Learning Tabular,28,0.0427,7.2146,CHOQUE,48.038,224,22.4,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,29,0.2772,-9.861,CHOQUE,48.201,215,21.5,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,30,-1.3606,0.2149,CHOQUE,48.792,249,24.9,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,31,0.3226,-1.6518,CHOQUE,11.183,121,12.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,32,-0.9884,-5.5578,CHOQUE,12.785,133,13.3,2,0.17,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,33,-1.3048,-7.6027,CHOQUE,47.984,239,23.9,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,34,1.3467,-3.2477,COMPLETADO,368.948,842,84.2,26,2.17,40.9,36.6
+pista_8_mirror,Q-Learning Tabular,35,1.3969,8.8582,CHOQUE,48.092,196,19.6,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,36,0.9252,-3.5359,CHOQUE,220.07,589,58.9,17,1.42,41.1,-1.0
+pista_8_mirror,Q-Learning Tabular,37,-0.5862,0.3758,CHOQUE,220.496,594,59.4,17,1.42,42.2,-1.0
+pista_8_mirror,Q-Learning Tabular,38,-1.207,4.0604,CHOQUE,48.185,251,25.1,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,39,0.5527,-2.7274,CHOQUE,48.085,224,22.4,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,40,-0.1795,9.4356,CHOQUE,219.841,615,61.5,17,1.42,44.3,-1.0
+pista_8_mirror,Q-Learning Tabular,41,-1.1339,9.2489,CHOQUE,12.023,137,13.7,2,0.17,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,42,-0.0145,-4.9644,CHOQUE,48.527,222,22.2,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,43,-1.3968,-0.055,CHOQUE,8.675,137,13.7,2,0.17,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,44,1.228,-3.9824,CHOQUE,220.213,579,57.9,17,1.42,40.4,-1.0
+pista_8_mirror,Q-Learning Tabular,45,-0.7237,-4.3032,CHOQUE,48.074,218,21.8,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,46,0.4876,-9.2623,COMPLETADO,367.854,852,85.2,26,2.17,41.1,37.2
+pista_8_mirror,Q-Learning Tabular,47,-0.5649,2.1913,CHOQUE,219.994,607,60.7,17,1.42,43.1,-1.0
+pista_8_mirror,Q-Learning Tabular,48,0.0602,0.0536,CHOQUE,48.29,219,21.9,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,49,0.1401,-8.9704,CHOQUE,48.162,222,22.2,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,50,-0.9454,-4.4271,CHOQUE,48.43,231,23.1,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,51,1.4088,8.1653,CHOQUE,220.541,578,57.8,17,1.42,40.1,-1.0
+pista_8_mirror,Q-Learning Tabular,52,0.8254,-5.2088,COMPLETADO,367.587,850,85.0,26,2.17,42.2,36.1
+pista_8_mirror,Q-Learning Tabular,53,1.3185,-7.1021,CHOQUE,48.35,215,21.5,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,54,1.1845,-0.2109,CHOQUE,49.12,223,22.3,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,55,0.2937,9.713,CHOQUE,48.03,227,22.7,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,56,1.2656,-5.1589,CHOQUE,48.046,223,22.3,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,57,-1.2345,3.4427,CHOQUE,48.055,239,23.9,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,58,-0.9121,5.2324,CHOQUE,48.747,229,22.9,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,59,-1.3643,-5.2472,CHOQUE,220.861,643,64.3,17,1.42,46.5,-1.0
+pista_8_mirror,Q-Learning Tabular,60,-0.524,4.5643,CHOQUE,47.514,232,23.2,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,61,-0.334,-2.6443,COMPLETADO,367.805,856,85.6,26,2.17,41.7,37.1
+pista_8_mirror,Q-Learning Tabular,62,-0.686,2.6461,CHOQUE,219.501,623,62.3,17,1.42,45.2,-1.0
+pista_8_mirror,Q-Learning Tabular,63,0.9862,2.6706,CHOQUE,220.395,580,58.0,17,1.42,40.5,-1.0
+pista_8_mirror,Q-Learning Tabular,64,-0.4297,0.7155,CHOQUE,48.182,236,23.6,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,65,-0.6572,-8.1942,CHOQUE,48.382,230,23.0,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,66,0.1281,6.706,CHOQUE,48.262,213,21.3,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,67,-1.0772,-3.5844,CHOQUE,219.994,600,60.0,17,1.42,43.2,-1.0
+pista_8_mirror,Q-Learning Tabular,68,0.9066,-6.2696,CHOQUE,47.657,223,22.3,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,69,-1.2763,-9.1845,CHOQUE,220.765,619,61.9,17,1.42,44.4,-1.0
+pista_8_mirror,Q-Learning Tabular,70,1.4607,1.8179,CHOQUE,48.062,225,22.5,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,71,0.8167,3.5513,CHOQUE,48.66,215,21.5,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,72,-0.9039,-9.6682,CHOQUE,47.838,248,24.8,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,73,-1.4834,0.2419,CHOQUE,220.653,618,61.8,17,1.42,43.8,-1.0
+pista_8_mirror,Q-Learning Tabular,74,0.9464,-5.4701,COMPLETADO,368.302,865,86.5,26,2.17,43.1,36.8
+pista_8_mirror,Q-Learning Tabular,75,0.6206,2.9035,COMPLETADO,367.439,843,84.3,26,2.17,39.8,37.3
+pista_8_mirror,Q-Learning Tabular,76,0.687,-6.5127,CHOQUE,48.356,223,22.3,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,77,0.8138,3.8188,CHOQUE,48.198,225,22.5,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,78,-1.2779,-2.2653,COMPLETADO,368.061,851,85.1,26,2.17,42.3,35.9
+pista_8_mirror,Q-Learning Tabular,79,-0.4246,8.7346,CHOQUE,48.132,235,23.5,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,80,-1.1524,-7.2496,CHOQUE,48.079,241,24.1,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,81,1.0893,-3.1787,CHOQUE,47.756,209,20.9,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,82,0.3699,-7.7305,CHOQUE,48.564,220,22.0,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,83,-0.5073,8.4939,CHOQUE,48.0,239,23.9,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,84,-1.3093,7.5468,CHOQUE,220.794,624,62.4,17,1.42,44.8,-1.0
+pista_8_mirror,Q-Learning Tabular,85,-0.5671,-4.8412,CHOQUE,48.158,229,22.9,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,86,-0.5245,3.1997,CHOQUE,219.859,628,62.8,17,1.42,44.2,-1.0
+pista_8_mirror,Q-Learning Tabular,87,0.6888,6.3444,COMPLETADO,368.67,843,84.3,26,2.17,40.8,36.6
+pista_8_mirror,Q-Learning Tabular,88,0.4127,1.104,CHOQUE,220.215,579,57.9,17,1.42,41.3,-1.0
+pista_8_mirror,Q-Learning Tabular,89,1.1616,0.593,CHOQUE,220.876,569,56.9,17,1.42,40.1,-1.0
+pista_8_mirror,Q-Learning Tabular,90,-0.0834,-5.163,CHOQUE,48.024,216,21.6,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,91,-1.1412,-8.1379,CHOQUE,48.32,237,23.7,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,92,0.6397,7.9443,CHOQUE,48.184,238,23.8,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,93,0.7824,8.0084,CHOQUE,48.292,218,21.8,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,94,0.1838,2.662,CHOQUE,10.124,111,11.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,95,0.8129,-3.2194,COMPLETADO,369.501,854,85.4,26,2.17,41.3,37.1
+pista_8_mirror,Q-Learning Tabular,96,-0.0186,-3.0158,COMPLETADO,367.304,879,87.9,26,2.17,43.3,37.8
+pista_8_mirror,Q-Learning Tabular,97,0.0682,4.5191,COMPLETADO,368.576,835,83.5,26,2.17,40.2,36.3
+pista_8_mirror,Q-Learning Tabular,98,-0.2174,7.9422,CHOQUE,48.132,231,23.1,5,0.42,-1.0,-1.0
+pista_8_mirror,Q-Learning Tabular,99,-1.4237,7.7417,COMPLETADO,367.764,865,86.5,26,2.17,43.4,36.3
+pista_8_mirror,Q-Learning Tabular,100,-1.1763,5.5975,CHOQUE,12.434,140,14.0,2,0.17,-1.0,-1.0
+pista_8_mirror,DQN Base,1,-0.3764,-9.3714,CHOQUE,-10.414,42,4.2,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,2,1.3521,2.7282,CHOQUE,-8.26,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,3,0.696,-3.7129,CHOQUE,-8.125,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,4,0.296,0.1714,CHOQUE,-8.266,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,5,-1.0319,8.1513,CHOQUE,-2.186,73,7.3,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,6,-1.032,-5.0142,CHOQUE,-8.563,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,7,-1.3257,-1.7923,CHOQUE,-2.228,79,7.9,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,8,1.0985,5.111,CHOQUE,-8.17,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,9,0.3033,-5.424,CHOQUE,-8.89,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,10,0.6242,-8.4604,CHOQUE,-8.879,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,11,-1.4382,-4.205,CHOQUE,-2.291,75,7.5,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,12,1.4097,-6.7756,CHOQUE,-8.943,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,13,0.9973,8.594,CHOQUE,-8.073,51,5.1,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,14,-0.863,6.1624,CHOQUE,-2.207,74,7.4,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,15,-0.9545,2.6681,CHOQUE,-2.737,92,9.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,16,-0.9498,7.4292,CHOQUE,-2.502,77,7.7,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,17,-0.5873,6.0734,CHOQUE,-2.645,52,5.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,18,0.0743,-6.2686,CHOQUE,-8.544,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,19,-0.2042,7.8512,CHOQUE,-2.779,52,5.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,20,-0.6263,0.7868,CHOQUE,-2.527,52,5.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,21,0.3356,6.1488,CHOQUE,-8.213,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,22,-1.0815,7.9218,CHOQUE,-2.394,76,7.6,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,23,-0.6236,-3.6399,CHOQUE,-8.295,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,24,-0.4009,-7.799,CHOQUE,-10.666,40,4.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,25,-0.1318,-5.4413,CHOQUE,-8.698,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,26,0.8555,-1.4578,CHOQUE,-8.388,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,27,-0.901,6.3603,CHOQUE,-2.445,77,7.7,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,28,0.0427,7.2146,CHOQUE,-2.856,51,5.1,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,29,0.2772,-9.861,CHOQUE,-9.922,44,4.4,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,30,-1.3606,0.2149,CHOQUE,-2.379,73,7.3,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,31,0.3226,-1.6518,CHOQUE,-8.21,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,32,-0.9884,-5.5578,CHOQUE,-8.37,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,33,-1.3048,-7.6027,CHOQUE,-8.539,47,4.7,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,34,1.3467,-3.2477,CHOQUE,-8.644,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,35,1.3969,8.8582,CHOQUE,-8.184,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,36,0.9252,-3.5359,CHOQUE,-2.387,64,6.4,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,37,-0.5862,0.3758,CHOQUE,-8.01,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,38,-1.207,4.0604,CHOQUE,-2.259,78,7.8,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,39,0.5527,-2.7274,CHOQUE,-8.472,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,40,-0.1795,9.4356,CHOQUE,-8.127,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,41,-1.1339,9.2489,CHOQUE,-2.355,77,7.7,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,42,-0.0145,-4.9644,CHOQUE,-8.188,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,43,-1.3968,-0.055,CHOQUE,-2.492,75,7.5,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,44,1.228,-3.9824,CHOQUE,-8.321,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,45,-0.7237,-4.3032,CHOQUE,-8.249,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,46,0.4876,-9.2623,CHOQUE,-8.332,51,5.1,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,47,-0.5649,2.1913,CHOQUE,-2.998,51,5.1,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,48,0.0602,0.0536,CHOQUE,-8.155,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,49,0.1401,-8.9704,CHOQUE,-9.71,45,4.5,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,50,-0.9454,-4.4271,CHOQUE,-8.206,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,51,1.4088,8.1653,CHOQUE,-8.194,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,52,0.8254,-5.2088,CHOQUE,-8.231,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,53,1.3185,-7.1021,CHOQUE,-8.659,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,54,1.1845,-0.2109,CHOQUE,-8.134,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,55,0.2937,9.713,CHOQUE,-8.036,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,56,1.2656,-5.1589,CHOQUE,-2.441,64,6.4,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,57,-1.2345,3.4427,CHOQUE,-2.334,78,7.8,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,58,-0.9121,5.2324,CHOQUE,-2.399,74,7.4,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,59,-1.3643,-5.2472,CHOQUE,-8.204,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,60,-0.524,4.5643,CHOQUE,-2.503,52,5.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,61,-0.334,-2.6443,CHOQUE,-8.354,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,62,-0.686,2.6461,CHOQUE,-2.932,51,5.1,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,63,0.9862,2.6706,CHOQUE,-8.158,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,64,-0.4297,0.7155,CHOQUE,-2.847,51,5.1,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,65,-0.6572,-8.1942,CHOQUE,-10.2,43,4.3,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,66,0.1281,6.706,CHOQUE,-8.423,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,67,-1.0772,-3.5844,CHOQUE,-2.428,81,8.1,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,68,0.9066,-6.2696,CHOQUE,-8.555,51,5.1,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,69,-1.2763,-9.1845,CHOQUE,-9.478,43,4.3,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,70,1.4607,1.8179,CHOQUE,-8.16,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,71,0.8167,3.5513,CHOQUE,-8.248,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,72,-0.9039,-9.6682,CHOQUE,-10.426,42,4.2,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,73,-1.4834,0.2419,CHOQUE,-2.312,71,7.1,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,74,0.9464,-5.4701,CHOQUE,-8.602,47,4.7,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,75,0.6206,2.9035,CHOQUE,-8.221,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,76,0.687,-6.5127,CHOQUE,-8.96,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,77,0.8138,3.8188,CHOQUE,-8.293,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,78,-1.2779,-2.2653,CHOQUE,-2.241,78,7.8,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,79,-0.4246,8.7346,CHOQUE,-2.512,52,5.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,80,-1.1524,-7.2496,CHOQUE,-8.175,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,81,1.0893,-3.1787,CHOQUE,-8.155,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,82,0.3699,-7.7305,CHOQUE,-8.57,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,83,-0.5073,8.4939,CHOQUE,-2.783,51,5.1,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,84,-1.3093,7.5468,CHOQUE,-2.357,81,8.1,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,85,-0.5671,-4.8412,CHOQUE,-8.313,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,86,-0.5245,3.1997,CHOQUE,-2.234,63,6.3,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,87,0.6888,6.3444,CHOQUE,-8.124,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,88,0.4127,1.104,CHOQUE,-8.217,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,89,1.1616,0.593,CHOQUE,-8.281,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,90,-0.0834,-5.163,CHOQUE,-8.361,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,91,-1.1412,-8.1379,CHOQUE,-8.352,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,92,0.6397,7.9443,CHOQUE,-8.192,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,93,0.7824,8.0084,CHOQUE,-8.368,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,94,0.1838,2.662,CHOQUE,-8.095,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,95,0.8129,-3.2194,CHOQUE,-8.503,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,96,-0.0186,-3.0158,CHOQUE,-8.295,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,97,0.0682,4.5191,CHOQUE,-8.149,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,98,-0.2174,7.9422,CHOQUE,-2.848,51,5.1,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN Base,99,-1.4237,7.7417,CHOQUE,-2.345,80,8.0,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN Base,100,-1.1763,5.5975,CHOQUE,-2.317,81,8.1,1,0.08,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),1,-0.3764,-9.3714,CHOQUE,12.594,93,9.3,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),2,1.3521,2.7282,CHOQUE,12.91,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),3,0.696,-3.7129,CHOQUE,12.353,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),4,0.296,0.1714,CHOQUE,12.628,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),5,-1.0319,8.1513,CHOQUE,12.704,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),6,-1.032,-5.0142,CHOQUE,12.337,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),7,-1.3257,-1.7923,CHOQUE,12.579,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),8,1.0985,5.111,CHOQUE,12.461,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),9,0.3033,-5.424,CHOQUE,12.277,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),10,0.6242,-8.4604,CHOQUE,12.62,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),11,-1.4382,-4.205,CHOQUE,12.386,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),12,1.4097,-6.7756,CHOQUE,12.437,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),13,0.9973,8.594,CHOQUE,12.326,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),14,-0.863,6.1624,CHOQUE,12.275,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),15,-0.9545,2.6681,CHOQUE,12.39,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),16,-0.9498,7.4292,CHOQUE,12.748,92,9.2,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),17,-0.5873,6.0734,CHOQUE,12.599,92,9.2,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),18,0.0743,-6.2686,CHOQUE,12.078,87,8.7,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),19,-0.2042,7.8512,CHOQUE,12.411,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),20,-0.6263,0.7868,CHOQUE,12.337,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),21,0.3356,6.1488,CHOQUE,12.324,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),22,-1.0815,7.9218,CHOQUE,12.261,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),23,-0.6236,-3.6399,CHOQUE,12.256,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),24,-0.4009,-7.799,CHOQUE,12.678,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),25,-0.1318,-5.4413,CHOQUE,12.408,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),26,0.8555,-1.4578,CHOQUE,12.399,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),27,-0.901,6.3603,CHOQUE,12.813,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),28,0.0427,7.2146,CHOQUE,12.696,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),29,0.2772,-9.861,CHOQUE,12.308,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),30,-1.3606,0.2149,CHOQUE,12.16,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),31,0.3226,-1.6518,CHOQUE,12.218,87,8.7,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),32,-0.9884,-5.5578,CHOQUE,12.253,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),33,-1.3048,-7.6027,CHOQUE,12.545,92,9.2,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),34,1.3467,-3.2477,CHOQUE,12.077,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),35,1.3969,8.8582,CHOQUE,12.479,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),36,0.9252,-3.5359,CHOQUE,12.264,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),37,-0.5862,0.3758,CHOQUE,12.196,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),38,-1.207,4.0604,CHOQUE,12.611,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),39,0.5527,-2.7274,CHOQUE,12.579,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),40,-0.1795,9.4356,CHOQUE,12.339,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),41,-1.1339,9.2489,CHOQUE,12.869,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),42,-0.0145,-4.9644,CHOQUE,12.285,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),43,-1.3968,-0.055,CHOQUE,12.32,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),44,1.228,-3.9824,CHOQUE,12.623,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),45,-0.7237,-4.3032,CHOQUE,12.596,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),46,0.4876,-9.2623,CHOQUE,12.343,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),47,-0.5649,2.1913,CHOQUE,12.596,92,9.2,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),48,0.0602,0.0536,CHOQUE,12.232,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),49,0.1401,-8.9704,CHOQUE,12.166,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),50,-0.9454,-4.4271,CHOQUE,12.283,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),51,1.4088,8.1653,CHOQUE,12.32,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),52,0.8254,-5.2088,CHOQUE,12.786,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),53,1.3185,-7.1021,CHOQUE,12.355,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),54,1.1845,-0.2109,CHOQUE,12.574,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),55,0.2937,9.713,CHOQUE,12.428,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),56,1.2656,-5.1589,CHOQUE,12.276,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),57,-1.2345,3.4427,CHOQUE,12.266,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),58,-0.9121,5.2324,CHOQUE,12.388,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),59,-1.3643,-5.2472,CHOQUE,12.066,92,9.2,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),60,-0.524,4.5643,CHOQUE,12.337,87,8.7,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),61,-0.334,-2.6443,CHOQUE,12.391,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),62,-0.686,2.6461,CHOQUE,12.711,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),63,0.9862,2.6706,CHOQUE,12.162,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),64,-0.4297,0.7155,CHOQUE,12.633,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),65,-0.6572,-8.1942,CHOQUE,12.383,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),66,0.1281,6.706,CHOQUE,12.331,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),67,-1.0772,-3.5844,CHOQUE,12.272,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),68,0.9066,-6.2696,CHOQUE,12.546,93,9.3,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),69,-1.2763,-9.1845,CHOQUE,12.691,93,9.3,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),70,1.4607,1.8179,CHOQUE,12.814,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),71,0.8167,3.5513,CHOQUE,12.375,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),72,-0.9039,-9.6682,CHOQUE,12.644,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),73,-1.4834,0.2419,CHOQUE,12.276,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),74,0.9464,-5.4701,CHOQUE,12.687,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),75,0.6206,2.9035,CHOQUE,12.077,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),76,0.687,-6.5127,CHOQUE,12.66,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),77,0.8138,3.8188,CHOQUE,12.472,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),78,-1.2779,-2.2653,CHOQUE,12.325,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),79,-0.4246,8.7346,CHOQUE,12.415,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),80,-1.1524,-7.2496,CHOQUE,12.468,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),81,1.0893,-3.1787,CHOQUE,12.363,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),82,0.3699,-7.7305,CHOQUE,12.288,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),83,-0.5073,8.4939,CHOQUE,12.245,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),84,-1.3093,7.5468,CHOQUE,12.342,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),85,-0.5671,-4.8412,CHOQUE,12.501,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),86,-0.5245,3.1997,CHOQUE,12.732,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),87,0.6888,6.3444,CHOQUE,12.313,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),88,0.4127,1.104,CHOQUE,12.453,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),89,1.1616,0.593,CHOQUE,12.435,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),90,-0.0834,-5.163,CHOQUE,12.298,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),91,-1.1412,-8.1379,CHOQUE,12.597,93,9.3,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),92,0.6397,7.9443,CHOQUE,12.188,88,8.8,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),93,0.7824,8.0084,CHOQUE,12.099,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),94,0.1838,2.662,CHOQUE,12.526,87,8.7,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),95,0.8129,-3.2194,CHOQUE,12.231,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),96,-0.0186,-3.0158,CHOQUE,12.128,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),97,0.0682,4.5191,CHOQUE,12.782,91,9.1,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),98,-0.2174,7.9422,CHOQUE,12.292,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),99,-1.4237,7.7417,CHOQUE,12.594,90,9.0,2,0.17,-1.0,-1.0
+pista_8_mirror,Double DQN (DDQN),100,-1.1763,5.5975,CHOQUE,12.172,89,8.9,2,0.17,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),1,-0.3764,-9.3714,CHOQUE,0.538,72,7.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),2,1.3521,2.7282,COMPLETADO,373.059,805,80.5,26,2.17,37.4,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),3,0.696,-3.7129,COMPLETADO,373.37,799,79.9,26,2.17,36.8,36.3
+pista_8_mirror,DQN-SPOM (Sin Pol.),4,0.296,0.1714,COMPLETADO,373.027,797,79.7,26,2.17,37.1,35.7
+pista_8_mirror,DQN-SPOM (Sin Pol.),5,-1.0319,8.1513,COMPLETADO,373.34,801,80.1,26,2.17,37.2,36.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),6,-1.032,-5.0142,CHOQUE,0.505,70,7.0,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),7,-1.3257,-1.7923,COMPLETADO,372.48,814,81.4,26,2.17,37.4,37.1
+pista_8_mirror,DQN-SPOM (Sin Pol.),8,1.0985,5.111,COMPLETADO,372.935,801,80.1,26,2.17,37.2,36.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),9,0.3033,-5.424,COMPLETADO,372.38,806,80.6,26,2.17,38.0,35.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),10,0.6242,-8.4604,CHOQUE,-8.054,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),11,-1.4382,-4.205,CHOQUE,0.649,70,7.0,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),12,1.4097,-6.7756,COMPLETADO,372.079,803,80.3,26,2.17,37.5,35.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),13,0.9973,8.594,COMPLETADO,372.55,805,80.5,26,2.17,37.4,36.3
+pista_8_mirror,DQN-SPOM (Sin Pol.),14,-0.863,6.1624,COMPLETADO,372.843,796,79.6,26,2.17,36.9,35.9
+pista_8_mirror,DQN-SPOM (Sin Pol.),15,-0.9545,2.6681,COMPLETADO,373.383,815,81.5,26,2.17,37.6,37.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),16,-0.9498,7.4292,COMPLETADO,373.538,800,80.0,26,2.17,36.5,36.5
+pista_8_mirror,DQN-SPOM (Sin Pol.),17,-0.5873,6.0734,COMPLETADO,373.405,806,80.6,26,2.17,37.2,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),18,0.0743,-6.2686,CHOQUE,-0.003,69,6.9,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),19,-0.2042,7.8512,COMPLETADO,372.463,796,79.6,26,2.17,36.4,36.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),20,-0.6263,0.7868,COMPLETADO,373.416,788,78.8,26,2.17,36.5,35.5
+pista_8_mirror,DQN-SPOM (Sin Pol.),21,0.3356,6.1488,COMPLETADO,373.772,798,79.8,26,2.17,37.3,35.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),22,-1.0815,7.9218,COMPLETADO,372.967,802,80.2,26,2.17,37.6,35.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),23,-0.6236,-3.6399,COMPLETADO,373.024,815,81.5,26,2.17,37.4,37.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),24,-0.4009,-7.799,CHOQUE,-8.102,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),25,-0.1318,-5.4413,COMPLETADO,371.086,823,82.3,26,2.17,38.6,36.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),26,0.8555,-1.4578,COMPLETADO,373.708,806,80.6,26,2.17,37.0,36.7
+pista_8_mirror,DQN-SPOM (Sin Pol.),27,-0.901,6.3603,COMPLETADO,373.155,806,80.6,26,2.17,37.9,36.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),28,0.0427,7.2146,COMPLETADO,373.464,801,80.1,26,2.17,36.7,36.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),29,0.2772,-9.861,CHOQUE,-8.64,47,4.7,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),30,-1.3606,0.2149,COMPLETADO,373.612,796,79.6,26,2.17,36.6,36.1
+pista_8_mirror,DQN-SPOM (Sin Pol.),31,0.3226,-1.6518,COMPLETADO,372.893,799,79.9,26,2.17,36.6,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),32,-0.9884,-5.5578,CHOQUE,-2.735,52,5.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),33,-1.3048,-7.6027,CHOQUE,-8.879,46,4.6,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),34,1.3467,-3.2477,COMPLETADO,372.919,800,80.0,26,2.17,36.9,36.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),35,1.3969,8.8582,COMPLETADO,372.454,805,80.5,26,2.17,37.4,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),36,0.9252,-3.5359,COMPLETADO,373.406,793,79.3,26,2.17,36.7,35.7
+pista_8_mirror,DQN-SPOM (Sin Pol.),37,-0.5862,0.3758,COMPLETADO,373.495,810,81.0,26,2.17,37.9,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),38,-1.207,4.0604,COMPLETADO,373.483,793,79.3,26,2.17,36.6,35.7
+pista_8_mirror,DQN-SPOM (Sin Pol.),39,0.5527,-2.7274,COMPLETADO,373.542,795,79.5,26,2.17,36.4,36.1
+pista_8_mirror,DQN-SPOM (Sin Pol.),40,-0.1795,9.4356,COMPLETADO,373.172,806,80.6,26,2.17,37.2,36.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),41,-1.1339,9.2489,COMPLETADO,372.903,792,79.2,26,2.17,37.5,34.9
+pista_8_mirror,DQN-SPOM (Sin Pol.),42,-0.0145,-4.9644,COMPLETADO,371.638,826,82.6,26,2.17,38.2,37.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),43,-1.3968,-0.055,COMPLETADO,373.357,815,81.5,26,2.17,37.6,37.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),44,1.228,-3.9824,COMPLETADO,373.289,804,80.4,26,2.17,37.5,36.1
+pista_8_mirror,DQN-SPOM (Sin Pol.),45,-0.7237,-4.3032,COMPLETADO,371.975,806,80.6,26,2.17,37.9,35.7
+pista_8_mirror,DQN-SPOM (Sin Pol.),46,0.4876,-9.2623,CHOQUE,-8.143,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),47,-0.5649,2.1913,COMPLETADO,373.096,819,81.9,26,2.17,38.3,36.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),48,0.0602,0.0536,COMPLETADO,373.407,802,80.2,26,2.17,37.2,36.1
+pista_8_mirror,DQN-SPOM (Sin Pol.),49,0.1401,-8.9704,CHOQUE,-8.185,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),50,-0.9454,-4.4271,CHOQUE,1.388,73,7.3,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),51,1.4088,8.1653,COMPLETADO,372.993,803,80.3,26,2.17,37.0,36.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),52,0.8254,-5.2088,COMPLETADO,373.271,802,80.2,26,2.17,37.3,35.9
+pista_8_mirror,DQN-SPOM (Sin Pol.),53,1.3185,-7.1021,COMPLETADO,370.914,808,80.8,26,2.17,38.1,35.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),54,1.1845,-0.2109,COMPLETADO,373.243,803,80.3,26,2.17,36.9,36.5
+pista_8_mirror,DQN-SPOM (Sin Pol.),55,0.2937,9.713,COMPLETADO,372.681,797,79.7,26,2.17,37.0,35.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),56,1.2656,-5.1589,COMPLETADO,373.101,803,80.3,26,2.17,36.9,36.5
+pista_8_mirror,DQN-SPOM (Sin Pol.),57,-1.2345,3.4427,COMPLETADO,372.742,792,79.2,26,2.17,36.2,36.1
+pista_8_mirror,DQN-SPOM (Sin Pol.),58,-0.9121,5.2324,COMPLETADO,373.625,799,79.9,26,2.17,37.2,35.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),59,-1.3643,-5.2472,CHOQUE,-2.956,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),60,-0.524,4.5643,COMPLETADO,373.346,801,80.1,26,2.17,37.0,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),61,-0.334,-2.6443,COMPLETADO,373.283,801,80.1,26,2.17,36.9,36.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),62,-0.686,2.6461,COMPLETADO,373.006,809,80.9,26,2.17,37.8,36.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),63,0.9862,2.6706,COMPLETADO,373.396,792,79.2,26,2.17,37.0,35.5
+pista_8_mirror,DQN-SPOM (Sin Pol.),64,-0.4297,0.7155,COMPLETADO,373.536,806,80.6,26,2.17,36.6,36.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),65,-0.6572,-8.1942,CHOQUE,-8.805,46,4.6,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),66,0.1281,6.706,COMPLETADO,373.832,792,79.2,26,2.17,36.5,35.9
+pista_8_mirror,DQN-SPOM (Sin Pol.),67,-1.0772,-3.5844,CHOQUE,1.551,73,7.3,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),68,0.9066,-6.2696,COMPLETADO,371.698,813,81.3,26,2.17,38.3,36.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),69,-1.2763,-9.1845,CHOQUE,-8.071,51,5.1,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),70,1.4607,1.8179,COMPLETADO,372.165,802,80.2,26,2.17,37.1,36.3
+pista_8_mirror,DQN-SPOM (Sin Pol.),71,0.8167,3.5513,COMPLETADO,373.201,804,80.4,26,2.17,37.1,36.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),72,-0.9039,-9.6682,COMPLETADO,371.653,809,80.9,26,2.17,37.5,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),73,-1.4834,0.2419,COMPLETADO,372.88,790,79.0,26,2.17,36.6,35.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),74,0.9464,-5.4701,COMPLETADO,372.829,806,80.6,26,2.17,37.3,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),75,0.6206,2.9035,COMPLETADO,373.537,792,79.2,26,2.17,36.4,35.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),76,0.687,-6.5127,CHOQUE,1.065,71,7.1,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),77,0.8138,3.8188,COMPLETADO,373.681,806,80.6,26,2.17,37.9,35.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),78,-1.2779,-2.2653,COMPLETADO,372.737,807,80.7,26,2.17,37.5,36.3
+pista_8_mirror,DQN-SPOM (Sin Pol.),79,-0.4246,8.7346,COMPLETADO,373.483,798,79.8,26,2.17,36.4,36.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),80,-1.1524,-7.2496,CHOQUE,-8.264,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),81,1.0893,-3.1787,COMPLETADO,373.606,802,80.2,26,2.17,36.9,36.5
+pista_8_mirror,DQN-SPOM (Sin Pol.),82,0.3699,-7.7305,CHOQUE,-2.908,51,5.1,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),83,-0.5073,8.4939,COMPLETADO,373.804,801,80.1,26,2.17,36.8,36.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),84,-1.3093,7.5468,COMPLETADO,373.289,802,80.2,26,2.17,37.1,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),85,-0.5671,-4.8412,CHOQUE,1.17,72,7.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),86,-0.5245,3.1997,COMPLETADO,373.471,805,80.5,26,2.17,37.0,36.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),87,0.6888,6.3444,COMPLETADO,372.289,804,80.4,26,2.17,37.5,36.3
+pista_8_mirror,DQN-SPOM (Sin Pol.),88,0.4127,1.104,COMPLETADO,373.062,792,79.2,26,2.17,36.3,36.1
+pista_8_mirror,DQN-SPOM (Sin Pol.),89,1.1616,0.593,COMPLETADO,373.379,810,81.0,26,2.17,37.4,36.6
+pista_8_mirror,DQN-SPOM (Sin Pol.),90,-0.0834,-5.163,COMPLETADO,371.991,800,80.0,26,2.17,36.9,36.5
+pista_8_mirror,DQN-SPOM (Sin Pol.),91,-1.1412,-8.1379,CHOQUE,-8.535,47,4.7,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),92,0.6397,7.9443,COMPLETADO,373.245,795,79.5,26,2.17,37.3,35.3
+pista_8_mirror,DQN-SPOM (Sin Pol.),93,0.7824,8.0084,COMPLETADO,373.245,810,81.0,26,2.17,37.2,36.8
+pista_8_mirror,DQN-SPOM (Sin Pol.),94,0.1838,2.662,COMPLETADO,373.236,802,80.2,26,2.17,37.3,36.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),95,0.8129,-3.2194,COMPLETADO,373.252,816,81.6,26,2.17,37.6,37.2
+pista_8_mirror,DQN-SPOM (Sin Pol.),96,-0.0186,-3.0158,COMPLETADO,372.308,811,81.1,26,2.17,37.5,36.9
+pista_8_mirror,DQN-SPOM (Sin Pol.),97,0.0682,4.5191,COMPLETADO,373.573,805,80.5,26,2.17,37.1,36.4
+pista_8_mirror,DQN-SPOM (Sin Pol.),98,-0.2174,7.9422,COMPLETADO,373.14,806,80.6,26,2.17,36.7,36.9
+pista_8_mirror,DQN-SPOM (Sin Pol.),99,-1.4237,7.7417,COMPLETADO,373.139,797,79.7,26,2.17,36.8,36.0
+pista_8_mirror,DQN-SPOM (Sin Pol.),100,-1.1763,5.5975,COMPLETADO,372.841,800,80.0,26,2.17,37.4,35.9
+pista_8_mirror,DQN-SPOM (Seguro),1,-0.3764,-9.3714,CHOQUE,-8.309,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),2,1.3521,2.7282,COMPLETADO,372.931,794,79.4,26,2.17,37.1,35.6
+pista_8_mirror,DQN-SPOM (Seguro),3,0.696,-3.7129,COMPLETADO,373.349,805,80.5,26,2.17,36.6,36.9
+pista_8_mirror,DQN-SPOM (Seguro),4,0.296,0.1714,COMPLETADO,372.924,793,79.3,26,2.17,37.0,35.3
+pista_8_mirror,DQN-SPOM (Seguro),5,-1.0319,8.1513,COMPLETADO,373.199,813,81.3,26,2.17,37.8,36.5
+pista_8_mirror,DQN-SPOM (Seguro),6,-1.032,-5.0142,CHOQUE,0.162,70,7.0,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),7,-1.3257,-1.7923,COMPLETADO,372.797,803,80.3,26,2.17,36.6,36.8
+pista_8_mirror,DQN-SPOM (Seguro),8,1.0985,5.111,COMPLETADO,373.056,807,80.7,26,2.17,37.1,36.8
+pista_8_mirror,DQN-SPOM (Seguro),9,0.3033,-5.424,COMPLETADO,371.378,817,81.7,26,2.17,38.4,36.3
+pista_8_mirror,DQN-SPOM (Seguro),10,0.6242,-8.4604,CHOQUE,-8.155,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),11,-1.4382,-4.205,COMPLETADO,371.675,811,81.1,26,2.17,37.6,36.7
+pista_8_mirror,DQN-SPOM (Seguro),12,1.4097,-6.7756,COMPLETADO,371.772,796,79.6,26,2.17,36.9,35.9
+pista_8_mirror,DQN-SPOM (Seguro),13,0.9973,8.594,COMPLETADO,373.641,817,81.7,26,2.17,37.6,37.0
+pista_8_mirror,DQN-SPOM (Seguro),14,-0.863,6.1624,COMPLETADO,373.576,797,79.7,26,2.17,36.6,36.2
+pista_8_mirror,DQN-SPOM (Seguro),15,-0.9545,2.6681,COMPLETADO,373.011,808,80.8,26,2.17,37.4,36.5
+pista_8_mirror,DQN-SPOM (Seguro),16,-0.9498,7.4292,COMPLETADO,373.674,807,80.7,26,2.17,37.3,36.6
+pista_8_mirror,DQN-SPOM (Seguro),17,-0.5873,6.0734,COMPLETADO,373.542,791,79.1,26,2.17,37.2,34.9
+pista_8_mirror,DQN-SPOM (Seguro),18,0.0743,-6.2686,CHOQUE,1.147,72,7.2,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),19,-0.2042,7.8512,COMPLETADO,373.5,807,80.7,26,2.17,37.2,36.5
+pista_8_mirror,DQN-SPOM (Seguro),20,-0.6263,0.7868,COMPLETADO,373.34,806,80.6,26,2.17,37.3,36.3
+pista_8_mirror,DQN-SPOM (Seguro),21,0.3356,6.1488,COMPLETADO,373.587,803,80.3,26,2.17,37.5,36.1
+pista_8_mirror,DQN-SPOM (Seguro),22,-1.0815,7.9218,COMPLETADO,373.594,783,78.3,26,2.17,36.3,35.2
+pista_8_mirror,DQN-SPOM (Seguro),23,-0.6236,-3.6399,COMPLETADO,372.707,806,80.6,26,2.17,37.0,36.6
+pista_8_mirror,DQN-SPOM (Seguro),24,-0.4009,-7.799,CHOQUE,-8.163,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),25,-0.1318,-5.4413,COMPLETADO,371.75,809,80.9,26,2.17,38.7,35.4
+pista_8_mirror,DQN-SPOM (Seguro),26,0.8555,-1.4578,COMPLETADO,373.511,808,80.8,26,2.17,37.6,36.3
+pista_8_mirror,DQN-SPOM (Seguro),27,-0.901,6.3603,COMPLETADO,372.856,804,80.4,26,2.17,38.2,35.2
+pista_8_mirror,DQN-SPOM (Seguro),28,0.0427,7.2146,COMPLETADO,373.219,798,79.8,26,2.17,36.9,36.0
+pista_8_mirror,DQN-SPOM (Seguro),29,0.2772,-9.861,COMPLETADO,372.278,806,80.6,26,2.17,37.9,36.0
+pista_8_mirror,DQN-SPOM (Seguro),30,-1.3606,0.2149,COMPLETADO,373.349,803,80.3,26,2.17,37.5,35.8
+pista_8_mirror,DQN-SPOM (Seguro),31,0.3226,-1.6518,COMPLETADO,373.496,798,79.8,26,2.17,37.1,36.0
+pista_8_mirror,DQN-SPOM (Seguro),32,-0.9884,-5.5578,CHOQUE,0.245,70,7.0,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),33,-1.3048,-7.6027,CHOQUE,-8.827,46,4.6,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),34,1.3467,-3.2477,COMPLETADO,373.301,797,79.7,26,2.17,36.5,36.3
+pista_8_mirror,DQN-SPOM (Seguro),35,1.3969,8.8582,COMPLETADO,372.969,801,80.1,26,2.17,36.8,36.3
+pista_8_mirror,DQN-SPOM (Seguro),36,0.9252,-3.5359,COMPLETADO,373.413,801,80.1,26,2.17,36.9,36.2
+pista_8_mirror,DQN-SPOM (Seguro),37,-0.5862,0.3758,COMPLETADO,373.574,792,79.2,26,2.17,36.3,35.9
+pista_8_mirror,DQN-SPOM (Seguro),38,-1.207,4.0604,COMPLETADO,373.326,802,80.2,26,2.17,37.7,35.7
+pista_8_mirror,DQN-SPOM (Seguro),39,0.5527,-2.7274,COMPLETADO,373.174,785,78.5,26,2.17,36.3,35.1
+pista_8_mirror,DQN-SPOM (Seguro),40,-0.1795,9.4356,COMPLETADO,372.988,821,82.1,26,2.17,38.3,36.7
+pista_8_mirror,DQN-SPOM (Seguro),41,-1.1339,9.2489,COMPLETADO,372.468,804,80.4,26,2.17,38.1,35.4
+pista_8_mirror,DQN-SPOM (Seguro),42,-0.0145,-4.9644,COMPLETADO,371.806,797,79.7,26,2.17,36.9,35.8
+pista_8_mirror,DQN-SPOM (Seguro),43,-1.3968,-0.055,COMPLETADO,373.297,811,81.1,26,2.17,37.0,37.4
+pista_8_mirror,DQN-SPOM (Seguro),44,1.228,-3.9824,COMPLETADO,373.49,809,80.9,26,2.17,37.5,36.5
+pista_8_mirror,DQN-SPOM (Seguro),45,-0.7237,-4.3032,COMPLETADO,372.045,800,80.0,26,2.17,36.5,36.4
+pista_8_mirror,DQN-SPOM (Seguro),46,0.4876,-9.2623,CHOQUE,-8.183,49,4.9,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),47,-0.5649,2.1913,COMPLETADO,373.274,803,80.3,26,2.17,37.9,35.6
+pista_8_mirror,DQN-SPOM (Seguro),48,0.0602,0.0536,COMPLETADO,373.437,796,79.6,26,2.17,36.2,36.4
+pista_8_mirror,DQN-SPOM (Seguro),49,0.1401,-8.9704,CHOQUE,-8.084,50,5.0,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),50,-0.9454,-4.4271,CHOQUE,1.661,74,7.4,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),51,1.4088,8.1653,COMPLETADO,373.286,793,79.3,26,2.17,36.6,35.9
+pista_8_mirror,DQN-SPOM (Seguro),52,0.8254,-5.2088,COMPLETADO,372.559,813,81.3,26,2.17,37.8,36.7
+pista_8_mirror,DQN-SPOM (Seguro),53,1.3185,-7.1021,COMPLETADO,372.058,806,80.6,26,2.17,37.6,36.3
+pista_8_mirror,DQN-SPOM (Seguro),54,1.1845,-0.2109,COMPLETADO,373.624,807,80.7,26,2.17,38.0,35.8
+pista_8_mirror,DQN-SPOM (Seguro),55,0.2937,9.713,COMPLETADO,372.666,806,80.6,26,2.17,37.6,36.1
+pista_8_mirror,DQN-SPOM (Seguro),56,1.2656,-5.1589,COMPLETADO,373.299,796,79.6,26,2.17,37.2,35.3
+pista_8_mirror,DQN-SPOM (Seguro),57,-1.2345,3.4427,COMPLETADO,373.505,801,80.1,26,2.17,37.4,35.8
+pista_8_mirror,DQN-SPOM (Seguro),58,-0.9121,5.2324,COMPLETADO,373.346,803,80.3,26,2.17,37.6,35.8
+pista_8_mirror,DQN-SPOM (Seguro),59,-1.3643,-5.2472,CHOQUE,-2.79,51,5.1,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),60,-0.524,4.5643,COMPLETADO,373.522,799,79.9,26,2.17,36.6,36.5
+pista_8_mirror,DQN-SPOM (Seguro),61,-0.334,-2.6443,COMPLETADO,372.648,800,80.0,26,2.17,36.5,36.7
+pista_8_mirror,DQN-SPOM (Seguro),62,-0.686,2.6461,COMPLETADO,373.445,804,80.4,26,2.17,37.0,36.6
+pista_8_mirror,DQN-SPOM (Seguro),63,0.9862,2.6706,COMPLETADO,372.86,808,80.8,26,2.17,37.0,36.7
+pista_8_mirror,DQN-SPOM (Seguro),64,-0.4297,0.7155,COMPLETADO,373.476,804,80.4,26,2.17,36.9,36.6
+pista_8_mirror,DQN-SPOM (Seguro),65,-0.6572,-8.1942,CHOQUE,-8.423,48,4.8,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),66,0.1281,6.706,COMPLETADO,372.93,798,79.8,26,2.17,37.1,35.8
+pista_8_mirror,DQN-SPOM (Seguro),67,-1.0772,-3.5844,COMPLETADO,371.715,799,79.9,26,2.17,37.5,35.6
+pista_8_mirror,DQN-SPOM (Seguro),68,0.9066,-6.2696,COMPLETADO,371.695,807,80.7,26,2.17,37.8,36.2
+pista_8_mirror,DQN-SPOM (Seguro),69,-1.2763,-9.1845,CHOQUE,-8.87,46,4.6,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),70,1.4607,1.8179,COMPLETADO,373.087,808,80.8,26,2.17,37.9,36.0
+pista_8_mirror,DQN-SPOM (Seguro),71,0.8167,3.5513,COMPLETADO,373.475,800,80.0,26,2.17,37.4,35.8
+pista_8_mirror,DQN-SPOM (Seguro),72,-0.9039,-9.6682,COMPLETADO,371.677,809,80.9,26,2.17,37.5,36.4
+pista_8_mirror,DQN-SPOM (Seguro),73,-1.4834,0.2419,COMPLETADO,373.41,813,81.3,26,2.17,38.1,36.3
+pista_8_mirror,DQN-SPOM (Seguro),74,0.9464,-5.4701,COMPLETADO,372.302,805,80.5,26,2.17,37.5,36.1
+pista_8_mirror,DQN-SPOM (Seguro),75,0.6206,2.9035,COMPLETADO,373.257,817,81.7,26,2.17,37.6,37.3
+pista_8_mirror,DQN-SPOM (Seguro),76,0.687,-6.5127,COMPLETADO,371.946,804,80.4,26,2.17,38.2,35.4
+pista_8_mirror,DQN-SPOM (Seguro),77,0.8138,3.8188,COMPLETADO,372.863,804,80.4,26,2.17,37.6,36.1
+pista_8_mirror,DQN-SPOM (Seguro),78,-1.2779,-2.2653,COMPLETADO,372.792,813,81.3,26,2.17,38.0,36.5
+pista_8_mirror,DQN-SPOM (Seguro),79,-0.4246,8.7346,COMPLETADO,373.229,788,78.8,26,2.17,37.1,34.8
+pista_8_mirror,DQN-SPOM (Seguro),80,-1.1524,-7.2496,CHOQUE,-8.599,47,4.7,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),81,1.0893,-3.1787,COMPLETADO,373.6,799,79.9,26,2.17,36.9,36.0
+pista_8_mirror,DQN-SPOM (Seguro),82,0.3699,-7.7305,COMPLETADO,371.549,808,80.8,26,2.17,37.1,36.9
+pista_8_mirror,DQN-SPOM (Seguro),83,-0.5073,8.4939,COMPLETADO,373.606,793,79.3,26,2.17,36.3,36.2
+pista_8_mirror,DQN-SPOM (Seguro),84,-1.3093,7.5468,COMPLETADO,374.05,801,80.1,26,2.17,37.7,35.4
+pista_8_mirror,DQN-SPOM (Seguro),85,-0.5671,-4.8412,CHOQUE,0.586,70,7.0,1,0.08,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),86,-0.5245,3.1997,COMPLETADO,373.696,805,80.5,26,2.17,37.1,36.5
+pista_8_mirror,DQN-SPOM (Seguro),87,0.6888,6.3444,COMPLETADO,373.286,793,79.3,26,2.17,37.2,35.5
+pista_8_mirror,DQN-SPOM (Seguro),88,0.4127,1.104,COMPLETADO,372.913,809,80.9,26,2.17,37.8,36.2
+pista_8_mirror,DQN-SPOM (Seguro),89,1.1616,0.593,COMPLETADO,373.376,809,80.9,26,2.17,37.0,37.2
+pista_8_mirror,DQN-SPOM (Seguro),90,-0.0834,-5.163,COMPLETADO,371.912,807,80.7,26,2.17,38.4,35.4
+pista_8_mirror,DQN-SPOM (Seguro),91,-1.1412,-8.1379,CHOQUE,-9.101,45,4.5,0,0.0,-1.0,-1.0
+pista_8_mirror,DQN-SPOM (Seguro),92,0.6397,7.9443,COMPLETADO,372.94,806,80.6,26,2.17,37.2,36.7
+pista_8_mirror,DQN-SPOM (Seguro),93,0.7824,8.0084,COMPLETADO,372.67,793,79.3,26,2.17,36.7,35.7
+pista_8_mirror,DQN-SPOM (Seguro),94,0.1838,2.662,COMPLETADO,373.749,806,80.6,26,2.17,37.6,36.2
+pista_8_mirror,DQN-SPOM (Seguro),95,0.8129,-3.2194,COMPLETADO,373.758,803,80.3,26,2.17,37.5,35.9
+pista_8_mirror,DQN-SPOM (Seguro),96,-0.0186,-3.0158,COMPLETADO,373.239,792,79.2,26,2.17,36.7,35.7
+pista_8_mirror,DQN-SPOM (Seguro),97,0.0682,4.5191,COMPLETADO,373.782,796,79.6,26,2.17,36.7,36.1
+pista_8_mirror,DQN-SPOM (Seguro),98,-0.2174,7.9422,COMPLETADO,372.912,791,79.1,26,2.17,36.7,35.5
+pista_8_mirror,DQN-SPOM (Seguro),99,-1.4237,7.7417,COMPLETADO,373.046,806,80.6,26,2.17,37.3,36.6
+pista_8_mirror,DQN-SPOM (Seguro),100,-1.1763,5.5975,COMPLETADO,373.476,795,79.5,26,2.17,36.3,36.1
