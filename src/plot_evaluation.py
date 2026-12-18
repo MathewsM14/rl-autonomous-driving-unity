@@ -4,41 +4,39 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 
+# Fuentes ampliadas para mantener legibilidad al escalar en la página (layout 2x2 + 1)
 plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["Times New Roman", "DejaVu Serif"],
-    "font.size": 9.5,
-    "axes.titlesize": 10.5,
-    "axes.titleweight": "bold",
-    "axes.labelsize": 9.5,
-    "xtick.labelsize": 8.0,
-    "ytick.labelsize": 8.5,
-    "legend.fontsize": 8.0,
+    "font.size": 12.5,
+    "axes.labelsize": 13.0,    "xtick.labelsize": 11.0,
+    "ytick.labelsize": 11.5,
+    "legend.fontsize": 10.5,
     "savefig.dpi": 600,
 })
 
 COLORS = {
-    "Q-Learning Tabular": "#0072B2",   # Azul
-    "DQN Base": "#D55E00",             # Naranja
-    "Double DQN (DDQN)": "#CC79A7",    # Magenta/Púrpura
-    "DQN-SPOM (Sin Pol.)": "#56B4E9",  # Azul claro
-    "DQN-SPOM (Seguro)": "#009E73",    # Verde esmeralda
+    "Q-Learning Tabular": "#0072B2",    # Azul
+    "DQN Base": "#D55E00",              # Naranja
+    "Double DQN (DDQN)": "#CC79A7",     # Magenta/Púrpura
+    "DQN-SPOM (sin pol.)": "#56B4E9",   # Azul claro
+    "DQN-SPOM (con pol.)": "#009E73",   # Verde esmeralda
 }
 
 ALGOS = [
     "Q-Learning Tabular",
     "DQN Base",
     "Double DQN (DDQN)",
-    "DQN-SPOM (Sin Pol.)",
-    "DQN-SPOM (Seguro)",
+    "DQN-SPOM (sin pol.)",
+    "DQN-SPOM (con pol.)",
 ]
 
 LABELS_SHORT = [
     "Q-Learning\nTabular",
     "DQN\nBase",
     "Double DQN\n(DDQN)",
-    "DQN-SPOM\n(Sin Pol.)",
-    "DQN-SPOM\n(Seguro)",
+    "DQN-SPOM\n(sin pol.)",
+    "DQN-SPOM\n(con pol.)",
 ]
 
 # Valores verificados de respaldo (se sobreescriben automáticamente desde los CSV)
@@ -133,97 +131,153 @@ data = {
     "mirror": load_summary_csv("eval_summary_100ep_pista_8_mirror_randinit.csv", fallback_data["mirror"]),
 }
 
-fig, axes = plt.subplots(2, 2, figsize=(13.6, 8.6))
-plt.subplots_adjust(left=0.06, right=0.98, top=0.89, bottom=0.09, wspace=0.22, hspace=0.42)
+OUT_DIR = "figuras_evaluacion"
+os.makedirs(OUT_DIR, exist_ok=True)
 
 legend_tracks = [
-    Patch(facecolor="#777777", alpha=0.45, edgecolor="black", label="Pista de Entrenamiento (lisas)"),
-    Patch(facecolor="#777777", alpha=0.85, edgecolor="black", hatch="//", label="Pista Inédita T/J (//)"),
-    Patch(facecolor="#777777", alpha=1.00, edgecolor="black", hatch="xx", label="Pista T/J Reflejada (xx)"),
+    Patch(facecolor="#777777", alpha=0.45, edgecolor="black", label="Entren. (lisas)"),
+    Patch(facecolor="#777777", alpha=0.85, edgecolor="black", hatch="//", label="T/J Inédita (//)"),
+    Patch(facecolor="#777777", alpha=1.00, edgecolor="black", hatch="xx", label="T/J Reflejada (xx)"),
 ]
-fig.legend(
-    handles=legend_tracks, loc="upper center", bbox_to_anchor=(0.5, 0.975),
-    ncol=3, frameon=True, facecolor="#F8F9FA", edgecolor="#CCCCCC", fontsize=8.4
-)
 
 x = np.arange(len(ALGOS))
-width = 0.26
+width = 0.27
 offsets = [-width, 0.0, width]
 track_keys = ["train", "tj", "mirror"]
 alphas = [0.45, 0.85, 1.00]
 hatches = ["", "//", "xx"]
 
-# PANEL (a): Tasa de Éxito (%)
-ax = axes[0, 0]
+
+def save_figure(fig, base_name):
+    png_path = os.path.join(OUT_DIR, f"{base_name}.png")
+    pdf_path = os.path.join(OUT_DIR, f"{base_name}.pdf")
+    fig.savefig(png_path, bbox_inches="tight", dpi=600)
+    fig.savefig(pdf_path, bbox_inches="tight")
+    plt.close(fig)
+    print(f"Generado: {png_path} | {pdf_path}")
+
+
+# -------------------------------------------------------------------------
+# 1. Tasa de Éxito (%)
+# -------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(6.8, 4.2))
 for tk, off, al, ht in zip(track_keys, offsets, alphas, hatches):
     bars = ax.bar(
         x + off, data[tk]["success"], width,
-        color=[COLORS[a] for a in ALGOS], alpha=al, edgecolor="black", linewidth=0.75, hatch=ht
+        color=[COLORS[a] for a in ALGOS], alpha=al, edgecolor="black", linewidth=0.85, hatch=ht
     )
     for r in bars:
         h = r.get_height()
         if not np.isnan(h):
             ax.annotate(f"{h:.0f}%", xy=(r.get_x() + r.get_width()/2, h),
-                        xytext=(0, 2.5), textcoords="offset points", ha="center", va="bottom",
-                        fontsize=6.5, fontweight="bold" if tk == "mirror" else "normal")
+                        xytext=(0, 3), textcoords="offset points", ha="center", va="bottom",
+                        fontsize=8.6, fontweight="bold" if tk == "mirror" else "normal")
 
-ax.set_title("(a) Tasa de Éxito (N = 100, inicio aleatorio)", pad=8)
 ax.set_ylabel("Episodios Completados (%)")
 ax.set_xticks(x)
 ax.set_xticklabels(LABELS_SHORT)
-ax.set_ylim(0, 118)
+ax.set_ylim(0, 120)
+ax.grid(axis="y", linestyle="--", alpha=0.35)
+ax.set_axisbelow(True)
+ax.legend(handles=legend_tracks, loc="lower center", bbox_to_anchor=(0.5, 1.02),
+          ncol=3, frameon=True, facecolor="#F8F9FA", edgecolor="#CCCCCC", fontsize=9.8)
+save_figure(fig, "fig_eval_exito")
 
-# PANEL (b): Distancia Media Recorrida (Puntos de control / 26)
-ax = axes[0, 1]
+
+# -------------------------------------------------------------------------
+# 2. Tasa de Choques (%)
+# -------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(6.8, 4.2))
+for tk, off, al, ht in zip(track_keys, offsets, alphas, hatches):
+    bars = ax.bar(
+        x + off, data[tk]["crash"], width,
+        color=[COLORS[a] for a in ALGOS], alpha=al, edgecolor="black", linewidth=0.85, hatch=ht
+    )
+    for r in bars:
+        h = r.get_height()
+        if not np.isnan(h):
+            ax.annotate(f"{h:.0f}%", xy=(r.get_x() + r.get_width()/2, h),
+                        xytext=(0, 3), textcoords="offset points", ha="center", va="bottom",
+                        fontsize=8.6, fontweight="bold" if tk == "mirror" else "normal")
+
+ax.set_ylabel("Episodios con Choque (%)")
+ax.set_xticks(x)
+ax.set_xticklabels(LABELS_SHORT)
+ax.set_ylim(0, 120)
+ax.grid(axis="y", linestyle="--", alpha=0.35)
+ax.set_axisbelow(True)
+ax.legend(handles=legend_tracks, loc="lower center", bbox_to_anchor=(0.5, 1.02),
+          ncol=3, frameon=True, facecolor="#F8F9FA", edgecolor="#CCCCCC", fontsize=9.8)
+save_figure(fig, "fig_eval_choques")
+
+
+# -------------------------------------------------------------------------
+# 3. Distancia Media Recorrida (Puntos de control / 26)
+# -------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(6.8, 4.2))
 for tk, off, al, ht in zip(track_keys, offsets, alphas, hatches):
     bars = ax.bar(
         x + off, data[tk]["ckpt_m"], width,
-        yerr=data[tk]["ckpt_sd"], capsize=2.2, error_kw={"elinewidth": 0.75},
-        color=[COLORS[a] for a in ALGOS], alpha=al, edgecolor="black", linewidth=0.75, hatch=ht
+        yerr=data[tk]["ckpt_sd"], capsize=2.8, error_kw={"elinewidth": 0.9},
+        color=[COLORS[a] for a in ALGOS], alpha=al, edgecolor="black", linewidth=0.85, hatch=ht
     )
     for r, sd in zip(bars, data[tk]["ckpt_sd"]):
         h = r.get_height()
         if not np.isnan(h):
             ax.annotate(f"{h:.1f}", xy=(r.get_x() + r.get_width()/2, h + sd),
-                        xytext=(0, 2.5), textcoords="offset points", ha="center", va="bottom",
-                        fontsize=6.2)
+                        xytext=(0, 3), textcoords="offset points", ha="center", va="bottom",
+                        fontsize=8.2)
 
-ax.axhline(26, color="#333333", linestyle=":", linewidth=1.1, label="Meta (26)")
-ax.axhline(12, color="#666666", linestyle="--", linewidth=0.9, label="1 Vuelta (12)")
-ax.set_title("(b) Distancia Recorrida (Puntos de control ± DE)", pad=8)
+line_meta = ax.axhline(26, color="#333333", linestyle=":", linewidth=1.3, label="Meta (26)")
+line_v1 = ax.axhline(12, color="#666666", linestyle="--", linewidth=1.1, label="1 Vuelta (12)")
 ax.set_ylabel("Puntos de Control Alcanzados")
 ax.set_xticks(x)
 ax.set_xticklabels(LABELS_SHORT)
-ax.set_ylim(0, 36.5)
-ax.legend(loc="upper center", ncol=2, frameon=True, facecolor="white", framealpha=0.92, fontsize=7.5)
+ax.set_ylim(0, 39)
+ax.grid(axis="y", linestyle="--", alpha=0.35)
+ax.set_axisbelow(True)
+ax.legend(handles=legend_tracks + [line_meta, line_v1], loc="lower center",
+          bbox_to_anchor=(0.5, 1.02), ncol=3, frameon=True,
+          facecolor="#F8F9FA", edgecolor="#CCCCCC", fontsize=9.2)
+save_figure(fig, "fig_eval_distancia")
 
-# PANEL (c): Recompensa Acumulada (Media ± DE)
-ax = axes[1, 0]
+
+# -------------------------------------------------------------------------
+# 4. Recompensa Acumulada (Media ± DE)
+# -------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(6.8, 4.2))
 for tk, off, al, ht in zip(track_keys, offsets, alphas, hatches):
     bars = ax.bar(
         x + off, data[tk]["rew_m"], width,
-        yerr=data[tk]["rew_sd"], capsize=2.2, error_kw={"elinewidth": 0.75},
-        color=[COLORS[a] for a in ALGOS], alpha=al, edgecolor="black", linewidth=0.75, hatch=ht
+        yerr=data[tk]["rew_sd"], capsize=2.8, error_kw={"elinewidth": 0.9},
+        color=[COLORS[a] for a in ALGOS], alpha=al, edgecolor="black", linewidth=0.85, hatch=ht
     )
     for r, sd in zip(bars, data[tk]["rew_sd"]):
         h = r.get_height()
         if not np.isnan(h):
             y_pos = h + sd if h >= 0 else h - sd
             va = "bottom" if h >= 0 else "top"
-            dy = 2.5 if h >= 0 else -2.5
+            dy = 3 if h >= 0 else -3
             ax.annotate(f"{h:.0f}", xy=(r.get_x() + r.get_width()/2, y_pos),
                         xytext=(0, dy), textcoords="offset points", ha="center", va=va,
-                        fontsize=6.1)
+                        fontsize=8.0)
 
-ax.axhline(0, color="#444444", linewidth=0.7)
-ax.set_title("(c) Recompensa Acumulada (Media ± DE)", pad=8)
+ax.axhline(0, color="#444444", linewidth=0.9)
 ax.set_ylabel("Recompensa Total")
 ax.set_xticks(x)
 ax.set_xticklabels(LABELS_SHORT)
-ax.set_ylim(-35, 515)
+ax.set_ylim(-45, 530)
+ax.grid(axis="y", linestyle="--", alpha=0.35)
+ax.set_axisbelow(True)
+ax.legend(handles=legend_tracks, loc="lower center", bbox_to_anchor=(0.5, 1.02),
+          ncol=3, frameon=True, facecolor="#F8F9FA", edgecolor="#CCCCCC", fontsize=9.8)
+save_figure(fig, "fig_eval_recompensa")
 
-# PANEL (d): Tiempo por Vuelta Completada (Vuelta 1 y Vuelta 2 en los 3 circuitos)
-ax = axes[1, 1]
+
+# -------------------------------------------------------------------------
+# 5. Tiempo por Vuelta Completada (Vuelta 1 y Vuelta 2 en los 3 circuitos)
+# -------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(8.0, 4.4))
 x_groups = np.arange(6)
 group_labels = [
     "Entren.\nV1", "Entren.\nV2",
@@ -231,7 +285,7 @@ group_labels = [
     "Espejo\nV1", "Espejo\nV2",
 ]
 
-bar_w = 0.16
+bar_w = 0.165
 for idx, algo in enumerate(ALGOS):
     vals = [
         data["train"]["lap1_m"][idx], data["train"]["lap2_m"][idx],
@@ -245,24 +299,23 @@ for idx, algo in enumerate(ALGOS):
     ]
     offset = (idx - 2.0) * bar_w
     bars = ax.bar(
-        x_groups + offset, vals, bar_w, yerr=errs, capsize=1.6,
-        error_kw={"elinewidth": 0.65},
-        label=algo, color=COLORS[algo], edgecolor="black", linewidth=0.65
+        x_groups + offset, vals, bar_w, yerr=errs, capsize=2.0,
+        error_kw={"elinewidth": 0.8},
+        label=algo, color=COLORS[algo], edgecolor="black", linewidth=0.75
     )
     for b, v, sd in zip(bars, vals, errs):
         if not np.isnan(v):
             ax.annotate(f"{v:.1f}s", xy=(b.get_x() + b.get_width()/2, v + sd),
-                        xytext=(0, 2.0), textcoords="offset points",
-                        ha="center", va="bottom", fontsize=5.6, rotation=90)
+                        xytext=(0, 3), textcoords="offset points",
+                        ha="center", va="bottom", fontsize=7.8, rotation=90)
 
-ax.set_title("(d) Tiempo por Vuelta Completada", pad=8)
 ax.set_ylabel("Tiempo de Simulación (s)")
 ax.set_xticks(x_groups)
 ax.set_xticklabels(group_labels)
-ax.set_ylim(0, 62)
-ax.legend(loc="upper left", ncol=2, frameon=True, facecolor="white", framealpha=0.92, fontsize=6.6)
+ax.set_ylim(0, 64)
+ax.grid(axis="y", linestyle="--", alpha=0.35)
+ax.set_axisbelow(True)
+ax.legend(loc="upper left", ncol=2, frameon=True, facecolor="white", framealpha=0.95, fontsize=9.2)
+save_figure(fig, "fig_eval_tiempos")
 
-plt.savefig("figura_comparativa_randinit_ieee.png", bbox_inches="tight", dpi=300)
-plt.savefig("figura_comparativa_randinit_ieee.pdf", bbox_inches="tight")
-print("Figuras generadas: 'figura_comparativa_randinit_ieee.png' y 'figura_comparativa_randinit_ieee.pdf'.")
-plt.show()
+print(f"\nListo. Todas las gráficas independientes se guardaron en '{OUT_DIR}/'.")

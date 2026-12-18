@@ -7,14 +7,20 @@ import torch.nn as nn
 from mlagents_envs.environment import UnityEnvironment
 from mlagents_envs.base_env import ActionTuple
 from mlagents_envs.side_channel.engine_configuration_channel import EngineConfigurationChannel
+from mlagents_envs.side_channel.environment_parameters_channel import EnvironmentParametersChannel
 
 # ==============================================================================
 # CONFIGURACIÓN DE EVALUACIÓN
 # ==============================================================================
 # Pista entrenamiento: ENV_PATH = "./Build_Car/ProyectoCarroIA.exe", TRACK_TAG = "pista_original"
 # Pista inédita T/J:   ENV_PATH = "./Build_Car_Pista8/ProyectoCarroIA.exe", TRACK_TAG = "pista_8"
-ENV_PATH = "./Build_Car_Pista8/ProyectoCarroIA.exe"
-TRACK_TAG = "pista_8"
+# Pista T/J espejo:    ENV_PATH = "./Build_Car_Pista8_Mirror/ProyectoCarroIA.exe", TRACK_TAG = "pista_8_mirror"
+ENV_PATH = "./Build_Car_Pista8_Mirror/ProyectoCarroIA.exe"
+TRACK_TAG = "pista_8_mirror"
+
+# Archivo de condiciones iniciales aleatorias con semilla fija
+INIT_CONDITIONS_CSV = "init_conditions_100.csv"
+USE_RANDOM_INIT = False        # True = usa init_conditions_100.csv | False = arranca en (0, 0)
 
 TEST_EPISODES = 100
 CHECKPOINTS_PER_LAP = 12
@@ -31,6 +37,24 @@ ZETA_MARGIN = 0.08
 BETA_POL = 60.0
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+
+def load_init_conditions(csv_path, num_episodes):
+    """Carga (lateral_offset_m, yaw_offset_deg) desde init_conditions_100.csv."""
+    if not USE_RANDOM_INIT or not os.path.exists(csv_path):
+        if USE_RANDOM_INIT:
+            print(f"[AVISO] No se encontró '{csv_path}'. Se evaluará sin perturbación (0.0 m, 0.0°).")
+        return [(0.0, 0.0)] * num_episodes
+
+    conditions = []
+    with open(csv_path, mode="r", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            conditions.append((float(row["lateral_offset_m"]), float(row["yaw_offset_deg"])))
+
+    if len(conditions) < num_episodes:
+        raise ValueError(f"'{csv_path}' solo tiene {len(conditions)} filas y se pidieron {num_episodes}.")
+    return conditions[:num_episodes]
 
 
 def extract_state_r7(obs_list):
@@ -87,7 +111,7 @@ class SPOM_DQN(nn.Module):
         return self.q_reward_head(features), self.q_safety_head(features)
 
 
-def run_evaluation(env, behavior_name, agent_name, policy_fn, csv_writer=None):
+def run_evaluation(env, behavior_name, agent_name, policy_fn, env_params_channel, init_conditions, csv_writer=None):
     rewards, steps_list, sim_times, checkpoints_list = [], [], [], []
     success_list, crash_list = [], []
     lap1_times, lap2_times = [], []
@@ -95,6 +119,10 @@ def run_evaluation(env, behavior_name, agent_name, policy_fn, csv_writer=None):
     t_start = time.time()
 
     for ep in range(1, TEST_EPISODES + 1):
+        lat_offset, yaw_offset = init_conditions[ep - 1]
+        env_params_channel.set_float_parameter("init_lateral_offset", lat_offset)
+        env_params_channel.set_float_parameter("init_yaw_deg", yaw_offset)
+
         env.reset()
         decision_steps, terminal_steps = env.get_steps(behavior_name)
         state = extract_state_r7(decision_steps.obs)
@@ -163,7 +191,8 @@ def run_evaluation(env, behavior_name, agent_name, policy_fn, csv_writer=None):
 
         if csv_writer is not None:
             csv_writer.writerow([
-                TRACK_TAG, agent_name, ep, status, round(ep_reward, 3), steps, sim_time_s,
+                TRACK_TAG, agent_name, ep, round(lat_offset, 4), round(yaw_offset, 4),
+                status, round(ep_reward, 3), steps, sim_time_s,
                 checkpoints, laps_distance,
                 t_v1 if t_v1 is not None else -1.0,
                 t_v2 if t_v2 is not None else -1.0
@@ -214,22 +243,32 @@ def run_evaluation(env, behavior_name, agent_name, policy_fn, csv_writer=None):
 
 
 def main():
+    init_conditions = load_init_conditions(INIT_CONDITIONS_CSV, TEST_EPISODES)
+
     engine_channel = EngineConfigurationChannel()
-    env = UnityEnvironment(file_name=ENV_PATH, seed=100, side_channels=[engine_channel], no_graphics=True)
+    env_params_channel = EnvironmentParametersChannel()
+    env = UnityEnvironment(
+        file_name=ENV_PATH,
+        seed=100,
+        side_channels=[engine_channel, env_params_channel],
+        no_graphics=True
+    )
     engine_channel.set_configuration_parameters(time_scale=20.0)
 
     env.reset()
     behavior_name = list(env.behavior_specs.keys())[0]
     all_stats = []
 
-    results_csv = f"eval_results_100ep_{TRACK_TAG}.csv"
-    summary_csv = f"eval_summary_100ep_{TRACK_TAG}.csv"
+    suffix = "_randinit" if USE_RANDOM_INIT else ""
+    results_csv = f"eval_results_100ep_{TRACK_TAG}{suffix}.csv"
+    summary_csv = f"eval_summary_100ep_{TRACK_TAG}{suffix}.csv"
 
     with open(results_csv, mode="w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow([
-            "track", "model", "episode", "status", "reward", "steps",
-            "sim_time_s", "checkpoints", "laps_distance", "lap1_time_s", "lap2_time_s"
+            "track", "model", "episode", "init_lateral_offset_m", "init_yaw_deg",
+            "status", "reward", "steps", "sim_time_s", "checkpoints",
+            "laps_distance", "lap1_time_s", "lap2_time_s"
         ])
 
         try:
@@ -240,7 +279,8 @@ def main():
                 q_table = np.load(q_path)
                 q_policy = lambda s: int(np.argmax(q_table[discretize_state(s)]))
                 all_stats.append(run_evaluation(
-                    env, behavior_name, "Q-Learning Tabular", q_policy, writer
+                    env, behavior_name, "Q-Learning Tabular", q_policy,
+                    env_params_channel, init_conditions, writer
                 ))
 
             # 2. DQN Base
@@ -257,7 +297,8 @@ def main():
                         return int(dqn_model(t).argmax(dim=1).item())
 
                 all_stats.append(run_evaluation(
-                    env, behavior_name, "DQN Base", dqn_policy, writer
+                    env, behavior_name, "DQN Base", dqn_policy,
+                    env_params_channel, init_conditions, writer
                 ))
 
             # 3. Double DQN (DDQN)
@@ -274,7 +315,8 @@ def main():
                         return int(ddqn_model(t).argmax(dim=1).item())
 
                 all_stats.append(run_evaluation(
-                    env, behavior_name, "Double DQN (DDQN)", ddqn_policy, writer
+                    env, behavior_name, "Double DQN (DDQN)", ddqn_policy,
+                    env_params_channel, init_conditions, writer
                 ))
 
             # 4. DQN-SPOM (Doble cabeza Q_r y Q_h con filtro de riesgo SA-REF)
@@ -294,12 +336,23 @@ def main():
                         q_pol = q_r - BETA_POL * excess_risk
                         return int(q_pol.argmax(dim=1).item())
 
+                def spom_no_pol_policy(s):
+                    with torch.no_grad():
+                        t = torch.tensor(s, dtype=torch.float32, device=device).unsqueeze(0)
+                        q_r, _ = spom_model(t)
+                        return int(q_r.argmax(dim=1).item())
+
                 all_stats.append(run_evaluation(
-                    env, behavior_name, "DQN-SPOM (Seguro)", spom_policy, writer
+                    env, behavior_name, "DQN-SPOM (sin pol.)", spom_no_pol_policy,
+                    env_params_channel, init_conditions, writer
+                ))
+
+                all_stats.append(run_evaluation(
+                    env, behavior_name, "DQN-SPOM (con pol.)", spom_policy,
+                    env_params_channel, init_conditions, writer
                 ))
 
             if all_stats:
-                # Guardar resumen estadístico en CSV separado
                 with open(summary_csv, mode="w", newline="", encoding="utf-8") as sf:
                     s_writer = csv.writer(sf)
                     s_writer.writerow([
@@ -319,7 +372,6 @@ def main():
                             round(st["mean_v2"], 2), round(st["std_v2"], 2), st["n_v2"]
                         ])
 
-                # Tabla consolidada final en consola
                 print("=" * 136)
                 print(
                     f"{'Algoritmo':20s} | {'Éxito':7s} | {'Choques':7s} | {'Recomp. (Media ± DE)':21s} | "
